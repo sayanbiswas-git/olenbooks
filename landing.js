@@ -205,7 +205,7 @@ function setButtonPrimary(el, makePrimary) {
 
 const detectedOS = detectOS();
 const OS_LABELS = {
-  windows: "Get from Microsoft Store",
+  windows: "Download for Windows",
   macos: "Download for macOS",
   linux: "Download for Linux",
 };
